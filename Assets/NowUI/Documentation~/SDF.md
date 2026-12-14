@@ -1,5 +1,9 @@
 # SDF Shapes
 
+> The `upm-core` Git package excludes this extension. Use the built-in
+> [shapes](Shapes.md) and [masks](Masks.md) or install the full upstream
+> package for the APIs below.
+
 `NowUI.Extensions.Sdf` draws several signed-distance-field primitives as one
 material-backed quad. Shape coordinates are local to the scene rect, and each
 shape merges with the accumulated field using the operation selected before it.

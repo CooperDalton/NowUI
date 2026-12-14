@@ -6,3 +6,11 @@ Analyzers~/**/obj/
 # examples live in Samples~.
 Example/
 Example.meta
+
+# Keep the composed shape shaders and their Resources out of Unity installs.
+Extensions/Sdf/
+Extensions/Sdf.meta
+
+# This source-only fixture exporter requires the full shape extension.
+Editor/NowStandaloneAssetExport.cs
+Editor/NowStandaloneAssetExport.cs.meta

@@ -1,5 +1,13 @@
 # NowUI
 
+This branch packages [NowUI 1.24.0](https://github.com/BlenMiner/NowUI/tree/nowui-v1.24.0)
+without the optional `NowUI.Sdf` shape renderer. Unity skips its shaders,
+materials and examples when installing the Git package. MSDF text, standard
+shapes, masks and gradients are unchanged.
+
+Install with `https://github.com/CooperDalton/NowUI.git?path=Assets/NowUI#upm-core`.
+For an installation with `NowSdf.Scene`, use the upstream package instead.
+
 NowUI is an immediate-mode UI renderer for Unity. It provides explicit and
 measured layout APIs, controls, MSDF text, gradients, themes, effects, vector
 animation, and hosts for UGUI, UI Toolkit, render pipelines, RenderTextures,
